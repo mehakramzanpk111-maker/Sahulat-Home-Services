@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Service | Sahulat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">Sahulat<span>.</span></h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#services">Services</a>
+            <a href="providers.html">Providers</a>
+            <a href="bookings.html">My Bookings</a>
+        </nav>
+
+        <a href="providers.html" class="header-link">Find a Provider</a>
+    </header>
+
+    <main class="booking-page">
+
+        <div class="booking-intro">
+            <span>BOOK YOUR SERVICE</span>
+            <h1>Let's Make Your Home Better</h1>
+            <p>Fill in your details and choose the service you need.</p>
+        </div>
+
+        <div class="booking-layout">
+
+            <section class="booking-form">
+                <h2>Booking Information</h2>
+                <p class="form-description">Please provide your details below.</p>
+
+                <form action="#">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="03XXXXXXXXX" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Select Service</label>
+                        <select id="service" required>
+                            <option value="">Choose a service</option>
+                            <option>Plumbing</option>
+                            <option>Electrician</option>
+                            <option>Cleaning</option>
+                            <option>AC Repair</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="area">Your Area</label>
+                        <input type="text" id="area" placeholder="Enter your area" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Booking Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Preferred Time</label>
+                            <select id="time" required>
+                                <option value="">Choose time</option>
+                                <option>Morning</option>
+                                <option>Afternoon</option>
+                                <option>Evening</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Additional Notes</label>
+                        <textarea id="notes" rows="4" placeholder="Describe your service needs..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit Booking</button>
+                </form>
+            </section>
+
+            <aside class="booking-info">
+                <div class="info-icon">🏡</div>
+                <h2>Why Choose Sahulat?</h2>
+                <p>We make finding trusted home professionals simple and convenient.</p>
+
+                <div class="info-item">
+                    <span>✓</span>
+                    <div>
+                        <h3>Verified Professionals</h3>
+                        <p>Find reliable service providers.</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <span>✓</span>
+                    <div>
+                        <h3>Easy Booking</h3>
+                        <p>Choose your service and preferred time.</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <span>✓</span>
+                    <div>
+                        <h3>Convenient Service</h3>
+                        <p>Home services made easier.</p>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer>
+        <h2>Sahulat.</h2>
+        <p>Making home services simple and convenient.</p>
+        <p>© 2026 Sahulat. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
